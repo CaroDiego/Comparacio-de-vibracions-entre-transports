@@ -1,0 +1,6 @@
+﻿transport,file,reason
+ferro,Ferros 2.csv,ningún tramo continuo alcanza cinco segundos
+ferro,multi_1796134465.8915129.csv,ningún tramo continuo alcanza cinco segundos
+ferro,multi_record_20261130-074625_6853fe.csv,faltan time o ax/ay/az (no se mezcla g-force con aceleración lineal)
+moto,multi_1796056927.10811.csv,ningún tramo continuo alcanza cinco segundos
+moto,multi_1796061668.929385.csv,ningún tramo continuo alcanza cinco segundos
